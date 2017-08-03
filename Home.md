@@ -9,6 +9,7 @@ For generate the hash for a String just create an instance of  **CabcAlgorithm**
 `CabcAlgorithm ca = new CabcAlgorithm();`
 
 `String hash = ca.wrapper("Sandwich.");`
+
 `System.out.println(hash);`
 
 ## Reverting the Hash 
