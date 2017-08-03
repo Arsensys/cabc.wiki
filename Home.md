@@ -22,4 +22,4 @@ For reverting the hash you can use the same instance of `CabcAlgorithm` class, t
 
 `String myString = ca.inverseCabc("FA192F56324F3A315015");`
 
-`System.out.println(hash);`
+`System.out.println(myString);`
