@@ -5,4 +5,5 @@ CABC is a simple cipher algorithm. It implements the [Substitution](https://en.w
 For generate the hash for a String just create an instance of  **CabcAlgorithm** class, then pass the String parameter to wrapper method. Example
 
 ``CabcAlgorithm ca = new CabcAlgorithm();``
+
 ``System.out.println(ca.wrapper("Sandwich."));``  
