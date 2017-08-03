@@ -1,4 +1,4 @@
-CABC is a simple cipher algorithm. It implements the [Substitution](https://en.wikipedia.org/wiki/Substitution_cipher) principles by using arrays of characters. Suffling the arrays will cause the algorithm to generate diferents hashes. CABC can generate different hashes deppending on the Characters table selected.
+CABC is a simple cipher algorithm. It implements the [Substitution](https://en.wikipedia.org/wiki/Substitution_cipher) principles by using arrays of characters. Suffling the arrays will cause the algorithm to generate different hashes. CABC can generate different hashes deppending on the Characters table selected.
 
 # How to Use
 
