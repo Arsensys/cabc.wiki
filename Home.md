@@ -4,7 +4,7 @@ CABC is a simple cipher algorithm. It implements the [Substitution](https://en.w
 
 ## Generating the Hash
 
-For generate the hash for a String just create an instance of  `CabcAlgorithm` class, then pass the String as a parameter to `wrapper` method. Example
+To generate the hash for a String just create an instance of  `CabcAlgorithm` class, then pass the String as a parameter to `wrapper` method. Example
 
 `CabcAlgorithm ca = new CabcAlgorithm();`
 
@@ -16,7 +16,7 @@ The algorithm can generate (based on the actual characters tables) many hash can
 
 ## Reverting the Hash 
 
-For reverting the hash you can use the same instance of `CabcAlgorithm` class, then pass the hash as a parameter to `inverseCabc` method. Example
+To reverting the hash you can use the same instance of `CabcAlgorithm` class, then pass the hash as a parameter to `inverseCabc` method. Example
 
 `CabcAlgorithm ca = new CabcAlgorithm();`
 
