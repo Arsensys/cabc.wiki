@@ -12,7 +12,7 @@ To generate the hash for a String just create an instance of  `CabcAlgorithm` cl
 
 `System.out.println(hash);`
 
-The algorithm can generate (based on the actual characters tables) many hash can, but all of them have the same information.
+The algorithm can generate (based on the actual characters tables) many hashes, but all of them have the same information.
 
 ## Reverting the Hash 
 
